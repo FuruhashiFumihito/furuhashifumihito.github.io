@@ -6,6 +6,11 @@
 #     text_en: "English"
 #     url: "https://..."     # 任意。設定すると文全体がリンクになる
 
+- date: "2026.12"
+  text_ja: "車車間通信による協調認識のための組合せVCG逆オークションについて、HKSTS 2026 の発表スライドを公開しました。"
+  text_en: "HKSTS 2026 slides on a combinatorial VCG reverse auction for cooperative perception over V2V communication."
+  url: https://speakerdeck.com/furuhashifumihito/2026-hksts-slide-furuhashi
+
 - date: "2026.09"
   text_ja: "JST ACT-X（2026年度、研究領域「AI共生社会を拓くサイバーインフラストラクチャ」）に採択されました。"
   text_en: "Selected for JST ACT-X (FY2026), research area “Cyberinfrastructure for AI Empowered Society”."
